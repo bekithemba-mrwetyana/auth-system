@@ -149,11 +149,27 @@ body {
     color: #666;
 }
 
-a {
+ a {
     color: #007BFF;
     text-decoration: none;
 }
 
 #loginSection {
     display: none;
+}
+
+.input-group input.error {
+    border-color: #e11d48;
+    background-color: #fff5f5;
+}
+
+.input-group input.success {
+    border-color: #22c55e;
+    background-color: #f0fdf4;
+}
+
+.error-message {
+    color: #e11d48;
+    font-size: 13px;
+    margin-top: 6px;
 }
