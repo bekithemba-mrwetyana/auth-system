@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication System</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+    <main class="auth-container">
+        <section id="signupSection" class="form-card">
+            <form id="signupForm" class="auth-form">
+                <h1>Create Account</h1>
+                <p class="form-description">Create your account to access our platform.</p>
+                <!-- First Name -->
+                <div class="input-group">
+                    <label for="signupFirstName">First Name</label>
+                    <input type="text" id="signupFirstName" name="firstName" placeholder="Enter your first name" required>
+                    <span class="error-message"></span>
+                </div>
+                <!-- Last Name -->
+                <div class="input-group">
+                    <label for="signupLastName">Last Name</label>
+                    <input type="text" id="signupLastName" name="lastName" placeholder="Enter your last name" required>
+                    <span class="error-message"></span>
+                </div>
+                <!-- Email -->
+                <div class="input-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" name="email" placeholder="Enter your email" required>
+                    <span class="error-message"></span>
+                </div>
+                <!-- Password -->
+                <div class="input-group">
+                    <label for="signupPassword">Password </label>
+                    <input type="password" id="signupPassword" name="password" placeholder="Enter your password" required>
+                    <span class="error-message"></span>
+                </div>
+                <!-- Confirm Password -->
+                <div class="input-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                    <span class="error-message"></span>
+                </div>
+                <!-- Button -->
+                <button type="submit" class="auth-button">Create Account</button>
+                <!-- Redirect -->
+                <p class="redirect-text">Already have an account?<a href="#" id="showLogin"> Login</a></p>       
+            </form>
+        </section>
+
+        <section id="loginSection" class="form-card">
+            <form id="loginForm" class="auth-form">
+                <h1>Welcome Back</h1>
+                <p class="form-description">Login to continue where you left off.</p>
+                <!-- Email -->
+                <div class="input-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="Enter your email" required>
+                    <span class="error-message"></span>
+                </div>
+                <!-- Password -->
+                <div class="input-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+                    <span class="error-message"></span>
+                </div>
+                <!-- Button -->
+                <button type="submit" class="auth-button">Login</button>
+                <!-- Redirect -->
+                <p class="redirect-text">Don't have an account?<a href="#" id="showSignup"> Register</a></p>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

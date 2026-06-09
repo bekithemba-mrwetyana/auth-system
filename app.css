@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.form-card {
+    background-color: #fff;
+    padding: 1.7rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.auth-form h1 {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    color: #333;
+    border-left: 4px solid #007BFF;
+    padding-left: 1rem;
+    text-transform: uppercase;
+}
+
+.auth-form .form-description {
+    margin-bottom: 1.5rem;
+    color: #666;
+    border-left: 2px solid #5f6163;
+    padding-left: 1.2rem;
+    text-align: justify;
+}
+
+.input-group {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    margin-bottom: 0.5rem;
+    color: #000000;
+}
+
+/* ------------------------------------ */
+
+/* .input-group input {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    font-size: 1rem;
+} */
+
+/* ------------------------------------ */
+
+/* .input-group input {
+    border: none;
+    border-bottom: 2px solid #ccc;
+    padding: 0.8rem;
+}
+
+.input-group input:focus {
+    border-color: #007BFF;
+    outline: none;
+} */
+
+/* ------------------------------------- */
+
+/* .input-group input {
+    width: 100%;
+    padding: 12px 4px;
+    border: none;
+    border-bottom: 2px solid #d1d5db;
+    background: transparent;
+    font-size: 15px;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-bottom-color: #2563eb;
+} */
+
+/* -------------------------------------------- */
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #f9fafb;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Placeholder */
+.input-group input::placeholder {
+    color: #999;
+}
+
+/* Focus State */
+.input-group input:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* Hover Effect */
+.input-group input:hover {
+    border-color: #b5b5b5;
+}
+
+/* ----------------------------------------------------- */
+
+.auth-button {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.auth-button:hover {
+    background-color: #0056b3;
+    transition: background-color 1s ease;
+    transform: translateY(-2px);
+}
+
+.redirect-text {
+    margin-top: 1rem;
+    text-align: center;
+    color: #666;
+}
+
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+#loginSection {
+    display: none;
+}
